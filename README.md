@@ -34,13 +34,14 @@ This project is intended solely for educational purposes. The techniques demonst
 
 ## 📸 Lab Screenshots
 
-The following screenshots demonstrate the practical activities performed during this lab.
-
 ### Password-Protected PDF Sample
-![Password-Protected PDF Sample](images/pdf-1.jpg)
+
+![Password-Protected PDF Sample](Pdf%201.jpg)
 
 ### Password Hash Analysis
-![Password Hash Analysis](images/pdf-2.jpg)
+
+![Password Hash Analysis](PDF%202.jpg)
 
 ### John the Ripper Lab Output
-![John the Ripper Lab Output](images/pdf-11.jpg)
+
+![John the Ripper Lab Output](pdf%2011.jpg)
